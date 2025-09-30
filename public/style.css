@@ -1,0 +1,37 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #a2daeb;
+    text-align: center;
+    margin: 20px;
+}
+
+form input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #9e6aba;
+}
+
+form button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background-color: #9e6aba;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e91e63;
+}
+
+.card {
+    border: 1px solid #e2e87c;
+    border-radius: 12px;
+    padding: 20px; 
+    margin: 20px;
+    width: 60%; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0,1);
+    background: #e2e87c;
+}
